@@ -1,0 +1,10 @@
+# Python 3.10+
+streamlit>=1.50,<2.0
+langchain-core>=1.0,<2.0
+langchain-community>=0.4,<0.5
+langchain-text-splitters>=1.0,<2.0
+langchain-google-genai>=4.0,<5.0
+langchain-groq>=1.0,<2.0
+faiss-cpu>=1.12,<2.0
+fastembed>=0.7,<1.0
+pypdf[crypto]>=6.0,<8.0
