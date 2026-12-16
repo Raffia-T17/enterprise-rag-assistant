@@ -113,15 +113,3 @@ Providers retire models regularly. If one stops working, enter a current ID unde
 - Tables and images are not specially parsed; there is no built-in OCR.
 - Before a multi-user company deployment, add authentication, document-level access control and a persistent vector store.
 
-## 💼 CV / Resume bullet points
-
-- Designed and built an end-to-end **Retrieval-Augmented Generation (RAG)** application with Python, LangChain 1.x, FAISS and Streamlit for question answering over multi-document enterprise policy PDFs.
-- Implemented **page-aware ingestion and source attribution**, linking generated answers to the originating PDF, page number and passage for auditability.
-- Integrated **two LLM providers (Google Gemini and Groq)** behind a single interface with token streaming and history-aware query rewriting.
-- Eliminated embedding API costs by running **BGE-small embeddings locally on CPU** with ONNX Runtime (FastEmbed).
-- Engineered **fault-tolerant document processing** that isolates corrupt, scanned and password-protected files without failing the batch, with actionable errors for authentication and rate-limit failures.
-- Separated retrieval and generation logic from the UI into a **framework-independent backend module**, enabling reuse behind a REST API or other clients.
-
-## 📄 License
-
-Free to use and modify. Add the license of your choice (e.g. MIT) before publishing.
